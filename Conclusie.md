@@ -1,0 +1,7 @@
+Wij wilden tijdens dit project het volgende uitzoeken:
+
+“In hoeverre hebben historische gebeurtenissen in Nederland invloed gehad op het stemgedrag van de bevolking tijdens de Tweede Kamer verkiezingen door de jaren heen?”
+
+Na weken aan dit project te hebben gezeten en na weken door alle data te struinen hebben we uiteindelijk een goed en breed beeld gekregen van de verdeling in de kamer tussen links en rechts. We hebben vanaf 1900 alle data bekeken en kunnen nu dus precies zien welke gebeurtenissen er welke invloed hebben gehad op de verhouding tussen links en rechts in het politieke landschap. We hadden van tevoren verwacht dat de gebeurtenissen in de Nederlandse geschiedenis veel invloed zouden hebben op de verdeling tussen links en rechts. Maar we kunnen na dit project concluderen dat dit veel minder invloed heeft dan wij dachten. 
+
+Nederland heeft een centrum rechtse politiek die door de jaren heen erg stabiel is gebleven. Wel zijn er uitzonderingen waarbij je wel een grote plotselinge verandering ziet na een gebeurtenis. De duidelijkste gebeurtenis is de dood op Pim Fortuyn in 2002, je ziet hier een enorme toename van rechtse zetels bij de nieuwe verkiezingen, van 75 naar 101 zetels.
