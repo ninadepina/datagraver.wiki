@@ -11,5 +11,3 @@
 5. **Uitleg gebeurtenis:** bij sommige gebeurtenissen is er gekozen om nog wat extra uitleg te geven, dit zodat de lezer meer achtergrondinformatie krijgt over deze gebeurtenis en hopelijk een beter beeld van de situatie.
 
 6. **X-as:** de x-as geeft de verdeling van de grafiek weer in procenten. Wanneer de gebruiker naar beneden scrollt op de pagina, blijft deze x-as boven aan de pagina vast geplakt zodat de gebruiker ten alle tijden weet waar hij/zij naar zit te kijken.
-
-***
