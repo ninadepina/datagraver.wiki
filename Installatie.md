@@ -1,4 +1,4 @@
-1. Clone this repository
+1. Clone deze repository
 
 ```
 $ git clone https://github.com/ninadepina/datagraver.git
